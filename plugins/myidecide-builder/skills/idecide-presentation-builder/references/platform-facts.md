@@ -2851,8 +2851,8 @@ Default colours are the presentation's: the theme colour, white, black. The wipe
 cropped to the canvas. Intro and outro sit on ONE layer at the top. After a voiceover LONGER than 5 s the
 slide ends the builder's usual tail (SH.TAIL_BUFFER, 0.25 s since 2026-12-02 — the same as a slide with no outro) after the voice and the outro ENDS on that frame (it starts early); after a line of 5 s or
 less that felt rushed, so there the outro STARTS when the voice ends and every layer runs to the end of the
-wipe. The voiceover starts HALFWAY
-into the intro. The client may change any of it in the edit chat (colour, speed, shape, more time before
+wipe. The voiceover starts AT 0, with the intro
+(Bren 2026-12-02; it was halfway into it). The client may change any of it in the edit chat (colour, speed, shape, more time before
 or after, on/off, one slide or all).
 
 **Not every slide wipes in (Bren, fifth note, 2026-11-13).** "To avoid overusing the transitions … allow

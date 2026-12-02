@@ -1109,8 +1109,8 @@ about half of the slides an outro leads into open with no intro at all: give tho
 their canvas and fade their background and first-frame layers in over it; an OUTRO on every
 slide that auto-advances (none on a menu, a question, a CTA or the cover); an outro in the colour of the
 next slide's intro — so every slide that flows into the menu leaves in the menu's colour; colours are the
-presentation's theme colour, white and black; both wipes on ONE track at the top; the voice starts halfway
-into the intro; after a voiceover longer than 5 s the slide ends the usual tail (0.5 s) after the voice with the outro ending on that last
+presentation's theme colour, white and black; both wipes on ONE track at the top; the voice starts at 0, with
+the intro; after a voiceover longer than 5 s the slide ends the usual tail (0.25 s) after the voice with the outro ending on that last
 frame, and after a line of 5 s or less the outro starts when the voice ends and every layer runs to the end
 of the wipe. The
 files, the platform facts that make it work (looping off, the hold baked into the file, offsets asserted
