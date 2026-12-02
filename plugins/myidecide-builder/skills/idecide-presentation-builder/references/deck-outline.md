@@ -432,7 +432,7 @@ when one message truly fits all of its options.
 PACING (binding): one slide per script row — NEVER merge rows into one
 slide. Standard slides target ≤10 seconds of narration; the deck should
 read as many short slides, not few long ones. Interactive slides (menus,
-questions, CTAs) hold ≥15s by design and are exempt.
+questions, CTAs) hold 30s by design and are exempt.
 
 ## Interaction limit — sliders and multi-select (binding)
 

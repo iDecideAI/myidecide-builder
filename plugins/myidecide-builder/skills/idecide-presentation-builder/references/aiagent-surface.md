@@ -496,7 +496,7 @@ window.aiagent.api.currentSlide.blocks.updateTextBoxStyling(
 ```js
 const B = window.aiagent.api.currentSlide.blocks;
 B.updateTiming(id, 0.8, 5.4);
-B.updateTiming(id, null, audioEnd + 0.3);   // 0.3s graphic tail past narration
+B.updateTiming(id, null, audioEnd + 0.25);   // 0.25s graphic tail past narration
 ```
 
 #### `blocks.setCornerRadius(blockId): Promise<boolean>`

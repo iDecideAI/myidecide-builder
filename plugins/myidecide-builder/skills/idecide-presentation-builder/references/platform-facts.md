@@ -2793,6 +2793,13 @@ Read live on deck 330 in the Builder (42 slides) and from its build record.
   floor the templates state ("media.band yields height to 30%").
 - **The overlap pass moves rows, not cells, and never over a photo band.**
 
+## 2026-11-14 — deck 244 on the canvas (extension → 2.3.13)
+
+- **An engine call made while the Builder is swapping scenes can kill the engine.** Right after a navigate or `api.slides.changeSlide`, `engine.scene.getCurrentPage()` threw `RuntimeError: memory access out of bounds` (wasm), and every later engine call threw the same until the page was reloaded. Waiting ~3 s after `changeSlide` resolves, then confirming `api.currentSlide.get().id`, before the first engine read avoided it. Seen twice on deck 244.
+- **`generateVideoThumbnailSequence` does not answer in a pane that is not being drawn** — it timed out (12 s) on every slide while the browser pane was hidden. A screenshot after `setPlaybackTime` is the fallback when a person's eyes are not needed on the tab.
+- **`api.currentSlide.blocks.removeBlock` returned true and the block was back after a reload** (one observation, "How Flexible It Is - 3"). `engine.block.destroy(id)` + a documented `updateTiming` on another block + `changeSlide` persisted.
+- **A plan's `field` is not the page's colour.** "What You Need - 3": `field: 'light'` in the plan, a black page on the canvas (C10-V22). Anything that needs the tone under a point with no block under it reads the page fill (`toneUnder`).
+
 ## Transitions — full-screen wipes between slides (2.3.10; proved by hand on deck 332, 2026-11-13)
 
 A TRANSITION IS THE PAIR (2.3.11, enforced in IDP.transitionChain): an outro is not placed when the slide it leads
@@ -2842,7 +2849,7 @@ no outro. A slide that AUTO-ADVANCES gets an intro and an OUTRO. An outro's colo
 of the slide it leads into — so every slide that flows into one slide leaves in THAT slide's colour.
 Default colours are the presentation's: the theme colour, white, black. The wipe is scaled to fill and
 cropped to the canvas. Intro and outro sit on ONE layer at the top. After a voiceover LONGER than 5 s the
-slide ends the builder's usual tail (SH.TAIL_BUFFER, 0.5 s — the same as a slide with no outro) after the voice and the outro ENDS on that frame (it starts early); after a line of 5 s or
+slide ends the builder's usual tail (SH.TAIL_BUFFER, 0.25 s since 2026-12-02 — the same as a slide with no outro) after the voice and the outro ENDS on that frame (it starts early); after a line of 5 s or
 less that felt rushed, so there the outro STARTS when the voice ends and every layer runs to the end of the
 wipe. The voiceover starts HALFWAY
 into the intro. The client may change any of it in the edit chat (colour, speed, shape, more time before
@@ -2885,7 +2892,7 @@ a covered end holds past the out point). The build uses the one-colour outros th
   the page stretched) — assert each clip's time offset, then the page duration, LAST, and verify from a
   reload.
 - Timing: voice offset = intro ÷ 2 (+ `delay`); everything that starts after frame 0 moves with it; with an
-  outro, page = last audio end + `gap` + (SH.TAIL_BUFFER, 0.5 s, when the voice runs longer than 5 s, else the outro's own
+  outro, page = last audio end + `gap` + (SH.TAIL_BUFFER, 0.25 s since 2026-12-02, when the voice runs longer than 5 s, else the outro's own
   length); without one, last audio end + the tail; outro offset = page − outro length.
 - Marks: the track carries `idecide/transition-track` and `idecide/transition-shift` (the seconds the
   voice was moved, so a second pass moves nothing); each clip carries `idecide/transition` =
@@ -2903,3 +2910,6 @@ in which colour) → `IDP.transitions` (the pass). It is the LAST step of a buil
 review) and runs again after an edit turn's retime; `job.transitions` holds the client's settings and what
 is applied, so only slides whose wipes changed are visited. The edit chat's `transitions` directive writes
 those settings. Gate: `scripts/smoke-transitions.mjs`.
+
+VOICE-OVER TIMING v4 (Bren 2026-12-02 - supersedes every older number in this file): (1) THE VOICE STARTS AT 0 on the slide's timeline - never halfway into an intro transition, never after a canvas lead; only a delay the client asks for moves it. (2) GRAPHICS END 0.25 s AFTER THE VOICE (SH.TAIL_BUFFER = 0.25; it was 0.5 s since 2026-08-24): an auto-advancing slide's length is voice end + 0.25 s and every layer runs to that frame. (3) PACE: every voice-over is the generated take sped up an even 10% with the pitch kept, silent tail trimmed first (docs/narration-timing-v4.md); the Builder has no tempo field yet, so a hand build stretches the files outside it (ffmpeg atempo=1.10) and uploads them. A short line (5 s or less) still lets the outro START when the voice ends. Why: the gaps between voice-overs and slides felt too large.
+(4) INTERACTIVE SLIDES HOLD 30 s (Bren 2026-12-02: "remember to extend the interactive slide graphics to 30s on screen"): ANY slide the viewer does not naturally leave when the voice-over finishes - a menu, a question, a CTA, the cover, and FINAL slides (thank-you / outcome screens) too - is 30 s long and every graphic runs to that last frame; the voice still starts at 0 and the 0.25 s tail applies only to auto-advancing slides. An in-place re-time never shortens a waiting slide.

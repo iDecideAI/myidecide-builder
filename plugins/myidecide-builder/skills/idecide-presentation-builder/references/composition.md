@@ -564,7 +564,7 @@ unit are verified against the real frame above them after placement.
 
 Slots enter in stack order, ~0.18s apart, 1–1.5s each, EaseOutQuint (never bare `EaseOut` — the builder shows it as a raw i18n key). Parts inside one
 slot enter 0.08s behind their own background — one object arriving, not four.
-Stage media gets 2–4s. Every layer runs to the last frame plus a 0.5s tail.
+Stage media gets 2–4s. Every layer runs to the last frame plus a 0.25s tail.
 
 ## The background plate is ALWAYS the backmost layer of its group (binding)
 
@@ -626,6 +626,19 @@ with no table entry is left exactly as written — no reserve, no guessing.
 
 The sample string uses mid-width letters, so it is neither the widest case
 ("MMMM") nor the narrowest ("iiii").
+
+---
+
+## What the builder checks after it has drawn (2.3.13, deck 244)
+
+These run on the finished slide, so they hold whatever the layout was:
+
+- **The mark's tone answers to what is really under it.** A photo or a clip: the frame is read under the mark. Nothing but the page: the page's own colour is read — a plan's `field` is not trusted over it. A picture that is more than a quarter dark AND more than a quarter light under the mark defeats both drawings: a soft dark plate (`brand-mark/plate`) goes under the mark and the light drawing sits on it.
+- **Binding the last two words of a line never strands the first.** "I'd Rather Deliver" stays "I'd Rather / Deliver"; it does not become "I'd / Rather Deliver".
+- **Siblings read at one size.** Item, row and card titles, panel and button labels on one slide take the smallest size among them; a spread past 20% is treated as designed and left.
+- **A headline on three lines tries its clause** — the two halves either side of the mark, at up to 14% smaller — and keeps its engine break when that does not make two lines.
+- **A band with nothing in it goes.** An overlay band lying on a full-bleed photo that holds no copy, mark or button is removed. A band that holds only the brand mark is not empty.
+- **A list glyph is 40px** beside its title, on the title's first line.
 
 
 ---
@@ -778,7 +791,7 @@ Always **one grouped unit** of stacked layers: plate (fill + corner radius = the
 - Page **1558 × 720**, one page per slide. The stage's solid field is the page colour itself; footage is placed through the platform's api (device-adaptive renditions), never as a raw fill.
 - Every text is **one block per string**, auto-height, named by role (`headline`, `eyebrow`, `body`, `numeral`…); buttons are `btn:<target>` / `btnurl:<url>` / `btnfinish:<TITLE>|<url>` plates with `btn/icon` + `btn/label`; lists are `row/*`, `card/*`, `chip/*`, `step/*`; graphics `bar/*`, `dot/*`, `stat/*`, `chart`.
 - Group marks (`idecide/group`, `idecide/groupRole`) ride in the slide's bytes so wiring, animation, edits and audits all see the same units.
-- **Animation:** heroes rise on their baseline; buttons grow; panels and rows slide from the nearer edge (the edge rule); bars grow upward; everything else fades; slots 0.18s apart bottom-to-top, parts 0.08s apart; stage media fades in slowly; EaseOutQuint everywhere; every layer runs to the slide's end (narration + 0.5s tail).
+- **Animation:** heroes rise on their baseline; buttons grow; panels and rows slide from the nearer edge (the edge rule); bars grow upward; everything else fades; slots 0.18s apart bottom-to-top, parts 0.08s apart; stage media fades in slowly; EaseOutQuint everywhere; every layer runs to the slide's end (narration + 0.25s tail).
 - The page is stamped `idecide/layout: fixed`: later passes only tighten text boxes, keep buttons apart and keep everything on canvas — a designed composition is never re-packed.
 - **Keep effects simple:** solid or single 2-stop gradient fills, at most one soft shadow per element, plain rect / rounded rect / ellipse. No blur, blend modes, masks or layered shadows.
 - Personalization tokens are literal bracketed strings in their own text blocks; the sender block is one element.

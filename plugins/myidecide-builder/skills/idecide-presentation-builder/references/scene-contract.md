@@ -114,7 +114,7 @@ belong to other brands and are not this deck's to reuse (see COMPOSING).
                                     // PACING: enhance, NEVER expand. On a
                                     // standard slide keep it ≤ ~30 words
                                     // (≈10s spoken). Menus/questions/CTAs
-                                    // hold ≥15s and may breathe.
+                                    // hold 30s and may breathe.
   "copy": {                         // the words — every string the scene shows lives here too
     "eyebrow": "...",               // ≤24 chars — a label, not a sentence
     "headline": "...",              // the KEY PHRASE: 2–7 words (nine at most), ≤70 chars; ≤28 may go hero-size — never a sentence from the voiceover

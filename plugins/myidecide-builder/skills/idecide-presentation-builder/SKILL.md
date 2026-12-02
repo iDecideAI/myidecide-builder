@@ -891,7 +891,7 @@ baseline; buttons grow; panels and rows slide in from the nearer edge — an
 element on the right half enters from the right, on the left half from the
 left; bars grow upward; everything else fades; slots arrive 0.18s apart
 bottom-to-top, parts of one object 0.08s apart; the background never
-animates. Every layer runs to the slide's end (narration + 0.5s tail).
+animates. Every layer runs to the slide's end (narration + 0.25s tail).
 Vary the text entrances by the deck language's motion note: no one headline
 entrance on more than a quarter of the deck.
 
@@ -917,7 +917,7 @@ intrigue first): a plain full-canvas rect named "Logo Reveal" on TOP, timed
 exactly to the rub-prompt narration (0→D1, the one element with no tail),
 carrying the four metadata keys and a blockAction record whose
 `interactionData` is the same config; every reveal layer starts at D1; the
-reveal narration plays at D1; the page runs D1 + D2 + 0.5s; `coverImageUrl` is
+reveal narration plays at D1; the page runs D1 + D2 + 0.25s; `coverImageUrl` is
 an upload-library r2 url (search a dark still with `searchStockImages`, import it
 with `importStockImageBatch([{provider, id}])` and read its `meta.uri` — never a
 provider url). The Builder renders the rub natively after a reload — the hand
@@ -1152,7 +1152,7 @@ The same surface, one slide at a time. Read before you write:
   voiceId, text, start, 0.5, 0.75, 0.15)` with the WHOLE line as it should now
   be spoken (the existing line plus the new sentence when they asked to add
   one), then destroy the old audio block only after the new one is on the
-  page, set the page to the new audio's end + 0.5s, run every other layer to
+  page, set the page to the new audio's end + 0.25s, run every other layer to
   that last frame keeping its start, make one documented call
   (`blocks.updateTiming` on the new audio), write the line to the slide's
   Notes, and commit. The voice is the presentation's own unless they name

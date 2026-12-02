@@ -50,7 +50,7 @@ the wording from here, the structure from the contract.
   4-sentence welcome (thanks + "this is interactive" + big-picture line +
   lead-in) is TWO slides. Only two exceptions may run long: a quote being
   read in full, and a beat where a provided video plays through.
-  (Interactive slides — menus, questions, CTAs — hold ≥15s by design;
+  (Interactive slides — menus, questions, CTAs — hold 30s by design;
   still one row each, but their VO may run a little fuller.)
 - Rows over 40 words are reserved for two cases only: menu invites and dense legal/finance explanations.
 - Mark vocal stress with ALL-CAPS single words inside a lowercase sentence:
@@ -408,12 +408,12 @@ narration engine Mike's team sent and the builder's own measurements:
   slide in the builder). Fast-cut decks run 15–17 [32]; explanation-heavy
   verticals up to 28 [28]. More, shorter slides > one long slide; only a
   full quote read or a play-through video earns a long sit, and
-  interactive slides hold ≥15s by design.
+  interactive slides hold 30s by design.
 - BUILDER DECKS: every slide = ONE row (multi-part is the logo reveal
   only — see the format contract); grow topics as "<Topic> - 1/2/3…"
   instead of stacking Parts. Interactive slides (menus, questions, CTAs)
   keep one row too — their VO may run a little fuller since they hold
-  ≥15s, but the row stays one beat. (The 12–23-Part intro pattern in the
+  30s, but the row stays one beat. (The 12–23-Part intro pattern in the
   legacy corpus examples predates this builder — do not reproduce it.)
 - One section = one slide (plus its Parts). Decks run 8–26 slides total: single-topic consumer decks 8–15;
   multi-lane product/opportunity decks 14–26. Content sections run 5–19 rows; hooks 3–6 rows before questions;
