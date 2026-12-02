@@ -4,12 +4,16 @@
   "displayName": "myiDecide Builder",
   "icon": ".claude-plugin/icon.png",
   "description": "Build and edit interactive myiDecide presentations directly in the myiDecide Builder — script, bespoke slide design, stock video, narration, menu wiring.",
-  "version": "2.3.13",
+  "version": "2.3.14",
   "author": {
     "name": "iDecide Interactive",
     "url": "https://idecide.com"
   },
   "homepage": "https://idecide.com",
+  "documentationUrl": "https://idecide.com/claude",
+  "supportUrl": "https://idecide.com/claude#help",
+  "privacyPolicyUrl": "https://idecide.com/policies/#sec12",
+  "termsOfServiceUrl": "https://idecide.com/policies/#sec1",
   "repository": "https://github.com/iDecideAI/myidecide-builder",
   "license": "LicenseRef-Proprietary",
   "keywords": [

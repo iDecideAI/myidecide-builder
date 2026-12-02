@@ -82,6 +82,26 @@ something it did not design.
 Claude re-reads the Builder's API reference at the start of every session, so
 it builds against the platform as it is today rather than a frozen snapshot.
 
+## Three things to try
+
+Each of these is a complete first message. Sign in to myiDecide first.
+
+1. **Build from a website.** "Build a new myiDecide presentation for my company. Our site is https://example.com — use it for the brand colours, the logo and what we do. Keep it short."
+2. **Build from a script you already have.** "Here is my script (attached). Build it as a myiDecide presentation, keep my wording, and give the viewer a main menu with one button per topic."
+3. **Change a presentation you already have.** "Open https://my.idecide.com/builder/create/<sessionId>. On the main menu, rename the third button to Pricing and make the voice-over on the Pricing slide shorter."
+
+Claude asks before it creates anything, shows you the plan, and builds in the
+Builder tab while you watch. Nothing is published for you: publishing a
+presentation stays a button you press in myiDecide.
+
+## If something goes wrong
+
+Every message Claude can show during a build has a plain-English entry, with
+what happened and what to do, in
+[`references/troubleshooting.md`](plugins/myidecide-builder/skills/idecide-presentation-builder/references/troubleshooting.md).
+The walkthrough at [idecide.com/claude](https://idecide.com/claude) covers
+installation screen by screen.
+
 ## What it reads and writes
 
 Everything this plugin knows is in this repository. `SKILL.md` and the files
@@ -133,7 +153,7 @@ Claude loads `SKILL.md` first and pulls a reference in only when it needs it.
 
 ## Support
 
-Questions and bug reports: [idecide.com](https://idecide.com)
+Questions and bug reports: [idecide.com](https://idecide.com) or [hi@idecide.com](mailto:hi@idecide.com)
 
 **Security.** To report a suspected vulnerability in this plugin, email
 [hi@idecide.com](mailto:hi@idecide.com). We read those and investigate them.
