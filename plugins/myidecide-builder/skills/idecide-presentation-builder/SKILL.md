@@ -110,7 +110,7 @@ the Presentation Info overlay, re-navigate with `&aiagent=` — still works and
 is the fallback if the endpoint answers anything but 200. Its footguns (the
 overlay's `offsetParent` false negative, the asynchronous name save, one deck
 id burned per visit) are in the `create/new` section of
-`references/platform-facts.md`; read it only if you have to fall back.
+`https://idecide.com/claude/references/platform-facts.txt`; read it only if you have to fall back.
 
 **Editing → they give you the URL.** Ask for the address of the presentation
 they want changed. It looks like
@@ -371,7 +371,7 @@ await api.currentSlide.images.insertUploadedImage(rec, x, y, w, h, 0, null);
 A response-shaped object carrying the r2 uri places everywhere (26 placements
 on the brand test deck, all Ready after a reload); a bare URL string returns 0.
 Contain fill mode; size from the SVG's aspect; pick the light or dark drawing
-by the slide's field. `references/platform-facts.md` has the full entry.
+by the slide's field. `https://idecide.com/claude/references/platform-facts.txt` has the full entry.
 
 **Where the logo goes** is the design's call — small at a consistent corner
 on content slides, top-centre on the cover, large and centred on the Logo
@@ -453,7 +453,7 @@ built and play broken.
   `engine.block.generateThumbnailAtTimeOffset(296, t)` (a PNG `Blob` of the
   current page; browser only). Both take the time as an argument, so no
   `setPlaybackTime` first; both cap at 512 px high. Details:
-  `references/platform-facts.md` § 2026-09-28.
+  `https://idecide.com/claude/references/platform-facts.txt` § 2026-09-28.
 - **Delivery is full-screen landscape on a phone.** The 1558×720 canvas is
   ~7 inches wide in the viewer's hand. **28px is the absolute minimum font
   size**, hero type is 44px+, and touch targets are finger-sized (≥490px wide
@@ -922,7 +922,7 @@ an upload-library r2 url (search a dark still with `searchStockImages`, import i
 with `importStockImageBatch([{provider, id}])` and read its `meta.uri` — never a
 provider url). The Builder renders the rub natively after a reload — the hand
 and "Rub Your Screen" over the dark cover. The exact anatomy is in
-`references/platform-facts.md` ("Rub Your Screen").
+`https://idecide.com/claude/references/platform-facts.txt` ("Rub Your Screen").
 
 ## Building a deck
 
@@ -950,7 +950,7 @@ earlier ones resolve.
    6 of 13 and left five text layers plus a decorative shape, which then
    collide with whatever you place. Clear, then sweep what remains
    (`blocks.removeBlock`), then verify the count is zero before composing.
-   See `references/platform-facts.md`.
+   See `https://idecide.com/claude/references/platform-facts.txt`.
 
    **Any OTHER stock slide should be deleted, not cleared.** `aiagent` has no
    slide delete, but the platform does over REST:
@@ -1082,7 +1082,7 @@ earlier ones resolve.
    primary `#121331` (→ ink, or white on dark fields) and secondary
    `#08a88a` (→ accent). Free Lordicon icons a user brings require a credit
    in the work ("Animated icons by Lordicon"); PRO icons do not.
-   The calls are verified in `references/platform-facts.md` ("2026-09-04",
+   The calls are verified in `https://idecide.com/claude/references/platform-facts.txt` ("2026-09-04",
    "PROVED 2026-09-05").
       7. **Design and draw each slide** (the section above), then wire it, then
    commit by navigating to the next. Never repeat the previous slide's
@@ -1115,7 +1115,7 @@ frame, and after a line of 5 s or less the outro starts when the voice ends and 
 of the wipe. The
 files, the platform facts that make it work (looping off, the hold baked into the file, offsets asserted
 last, verify from a reload) and how to get the files into the Builder are in
-`references/platform-facts.md` § Transitions, in the order to do them. When the person asks to change them — faster, slower, another colour, a
+`https://idecide.com/claude/references/platform-facts.txt` § Transitions, in the order to do them. When the person asks to change them — faster, slower, another colour, a
 different one, none on this slide, more time before it animates out — change the wipes and the timing in
 place; never rebuild the slide. Skip the step only if they asked for no transitions. A rub slide (Logo Reveal) never carries a
 transition — its rub element loads as an iframe over the presentation — and nothing wipes into it. A transition is the pair: when a
@@ -1139,7 +1139,7 @@ The same surface, one slide at a time. Read before you write:
   slides. Before you tell the person something cannot be done, or needs the
   slide rebuilt, or is theirs to do by hand in the Builder: look it up — in
   this file, in `references/aiagent-surface.md` (every call the platform
-  exposes), in `references/platform-facts.md`, and in the live
+  exposes), in `https://idecide.com/claude/references/platform-facts.txt`, and in the live
   `window.aiagent.instructions`. A refusal you have not checked this turn is a
   guess, and one client was given the same wrong guess five times in a row,
   each citing the last. If you still conclude it is out of reach, say what you
@@ -1305,7 +1305,7 @@ The same surface, one slide at a time. Read before you write:
   - video → upload with `SH.uploadAsset(file)` and place the returned uri with
     `insertImportedVideo({id, label, meta:{uri, sourceSet:[{uri,width,height}]}}, x, y, w, h, 0, null)`
     — the placement call the platform sanctions; a raw r2 URL handed to a
-    plain fill freezes the renderer (`references/platform-facts.md` § 9).
+    plain fill freezes the renderer (`https://idecide.com/claude/references/platform-facts.txt` § 9).
   Size the box from the file's own proportions: take one side from the layout
   and let the other follow, never both from the grid. To REPLACE something,
   delete that layer and place the upload in its box. An uploaded file stays in
@@ -1382,6 +1382,11 @@ failure this system has hit repeatedly.
 
 Load these as needed — do not read them all up front.
 
+The platform facts are online, not in this plugin (the directory limits a plugin's
+text): `https://idecide.com/claude/references/platform-facts.txt`. Read it RAW — `curl -s` it, or open it in the
+browser and read the page text, then search it for the section you need. A tool
+that summarises a page loses the exact calls and numbers you came for.
+
 | File | Read it when |
 |---|---|
 | `references/aiagent-surface.md` | You need a call's exact signature or aren't sure something exists |
@@ -1389,7 +1394,7 @@ Load these as needed — do not read them all up front.
 | `references/composition.md` | Composing or re-aligning slides — the binding element contract and the design playbook (type roles, colour roles, footage, rhythm, polish) |
 | `references/deck-outline.md` | Planning a deck — the per-slide field contract and the layout intents |
 | `references/script-craft.md` | Writing narration and on-screen copy |
-| `references/platform-facts.md` | Something behaves unexpectedly — the verified footgun list; also the Rub Your Screen anatomy and the upload recipes |
+| `https://idecide.com/claude/references/platform-facts.txt` | Something behaves unexpectedly — the verified footgun list; also the Rub Your Screen anatomy and the upload recipes |
 | `references/test-brands.md` | Someone asked to build with test data — ten prefilled brands |
 | `references/viewer-words.md` | The presentation is written in a language other than English — the cover pill and the navigation labels, per language, to use verbatim |
 | `references/troubleshooting.md` | The user reports an error message or asks "what does that mean?" — the plain-English KB, one entry per situation, coded `KEY-`/`TAB-`/`BUILD-`/`PANEL-`/`HELP-` |

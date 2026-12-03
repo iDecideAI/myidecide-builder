@@ -144,7 +144,7 @@ nowhere else. Data handling on the myiDecide side is covered by the
 | `references/scene-contract.md` | The slide design contract — the vocabulary every slide is designed in |
 | `references/composition.md` | Element contract and the design playbook |
 | `references/deck-outline.md` | The per-slide plan contract |
-| `references/platform-facts.md` | Verified platform behaviour and footguns |
+| [`platform-facts.txt`](https://idecide.com/claude/references/platform-facts.txt) (online — kept out of the plugin for the directory's size limit) | Verified platform behaviour and footguns |
 | `references/script-craft.md` | Writing the narration and on-screen copy |
 | `references/test-brands.md` | Prefilled answers for demo builds |
 | `references/troubleshooting.md` | Plain-English help for every message you might see, one entry per situation |
