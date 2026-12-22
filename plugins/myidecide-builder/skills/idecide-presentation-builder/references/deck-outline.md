@@ -430,8 +430,9 @@ slide per distinct choice on preference questions; share a response only
 when one message truly fits all of its options.
 
 PACING (binding): one slide per script row — NEVER merge rows into one
-slide. Standard slides target ≤10 seconds of narration; the deck should
-read as many short slides, not few long ones. Interactive slides (menus,
+slide, and never split one either. Standard slides run 8–12 seconds of
+narration (the script has already folded lines under 7 seconds into a
+neighbour); the deck should read as steady beats, not a flicker of short ones. Interactive slides (menus,
 questions, CTAs) hold 30s by design and are exempt.
 
 ## Interaction limit — sliders and multi-select (binding)

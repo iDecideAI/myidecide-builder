@@ -41,14 +41,17 @@ the wording from here, the structure from the contract.
 - Use "I" only when a personal rep narrates: "I'm so excited to get to know you a little" [31].
 - Refer to the sender obliquely when relevant: "The person who sent this to you must really care about you" [28].
 - Use contractions everywhere ("you'll," "we're," "doesn't"). Drop them only inside legal/compliance sentences.
-- Hold each row to ONE beat: median 20–25 words (~8 seconds of VO), HARD
-  CEILING ~30 words (≈10 seconds). CRITICAL: in the builder, ALL Parts
-  sharing one Slide Name merge into ONE narration on ONE set of graphics —
-  so a standard content slide gets ONE Part (~≤30 words TOTAL). Anything
-  longer becomes a NEW SLIDE NAME ("<Topic> - 2", "Welcome - 2"), never
-  just a new Part. MORE, SHORTER slides always beats one long sit. A
-  4-sentence welcome (thanks + "this is interactive" + big-picture line +
-  lead-in) is TWO slides. Only two exceptions may run long: a quote being
+- Hold each slide to 25–35 words (8–12 seconds of VO). FLOOR ~20 words
+  (7 seconds): a line shorter than that is not its own slide — it shares a
+  Slide Name with the beat before or after it (never with a menu, question
+  or closing-choice slide), unless it is the one-line response to a
+  viewer's answer. CEILING ~40 words (≈14 seconds): past that, the rest
+  becomes a NEW SLIDE NAME ("<Topic> - 2", "Welcome - 2"). CRITICAL: in
+  the builder, ALL Parts sharing one Slide Name merge into ONE narration
+  on ONE set of graphics, so a slide is judged by its TOTAL words. A run
+  of 3–6 second slides reads as choppy (Bren 2026-12-16: the split-long-
+  slides rule had overcorrected). A 4-sentence welcome (thanks + "this is
+  interactive" + big-picture line + lead-in) is TWO slides. Only two exceptions may run long: a quote being
   read in full, and a beat where a provided video plays through.
   (Interactive slides — menus, questions, CTAs — hold 30s by design;
   still one row each, but their VO may run a little fuller.)
@@ -403,7 +406,8 @@ narration engine Mike's team sent and the builder's own measurements:
 
 ## 9. Pacing
 
-- ~20–25 words per VO row (~8 seconds), hard ceiling ~30 (≈10s) — split
+- 25–35 words per slide (8–12 seconds); floor ~20 words (7s) — fold a
+  shorter line into its neighbour; ceiling ~40 (≈14s) — split
   longer beats into a NEW SLIDE NAME (parts merge into one narration per
   slide in the builder). Fast-cut decks run 15–17 [32]; explanation-heavy
   verticals up to 28 [28]. More, shorter slides > one long slide; only a

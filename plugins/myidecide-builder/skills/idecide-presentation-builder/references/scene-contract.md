@@ -112,8 +112,9 @@ belong to other brands and are not this deck's to reuse (see COMPOSING).
                                     // deck, whatever it is called. Voiceover
                                     // begins on slide 2 and runs from there.
                                     // PACING: enhance, NEVER expand. On a
-                                    // standard slide keep it ≤ ~30 words
-                                    // (≈10s spoken). Menus/questions/CTAs
+                                    // standard slide keep it ≤ ~40 words
+                                    // (≈14s spoken) and never trim a
+                                    // 25–35-word line shorter. Menus/questions/CTAs
                                     // hold 30s and may breathe.
   "copy": {                         // the words — every string the scene shows lives here too
     "eyebrow": "...",               // ≤24 chars — a label, not a sentence

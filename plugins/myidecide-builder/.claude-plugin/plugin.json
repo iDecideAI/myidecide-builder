@@ -2,9 +2,9 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "myidecide-builder",
   "displayName": "myiDecide Builder",
-  "icon": ".claude-plugin/icon.png",
+  "icon": "./icon.png",
   "description": "Build and edit interactive myiDecide presentations directly in the myiDecide Builder — script, bespoke slide design, stock video, narration, menu wiring.",
-  "version": "2.3.20",
+  "version": "2.3.21",
   "author": {
     "name": "iDecide Interactive",
     "url": "https://idecide.com"

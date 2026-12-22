@@ -15,19 +15,21 @@ itself rather than like a template.
 
 ## Install
 
-**In Cowork**, in the Claude desktop app — open the **Cowork** tab first, then
-**Customize**. There are two things to add: the *marketplace*, then the *plugin*
-on it. Missing the second step is the usual reason nothing appears.
+**In the Claude desktop app.** There are two things to add: the *marketplace*,
+then the *plugin* on it. Missing the second step is the usual reason nothing
+appears.
 
-1. Open **Customize** in the left sidebar, then the **Plugins** tab
+1. Open **Plugins** in the left sidebar
 2. Click **Add** at the top right → **Add marketplace**
 3. Choose **Add from a repository** — not *Browse Anthropic sources*
-4. Paste `https://github.com/iDecideAI/myidecide-builder`, then click the
-   **Use "…"** line that appears underneath
-5. **Search the plugin list for “myiDecide Builder” and click Add.** Adding the
-   marketplace on its own installs nothing
-6. Start a **new** chat — plugins load when a conversation begins — then type
-   `/` and pick **idecide-presentation-builder**
+4. Paste `https://github.com/iDecideAI/myidecide-builder`, turn on
+   **Sync automatically**, then click **Sync**
+5. **Open “myiDecide Builder” — it appears when the sync finishes — and click
+   Add.** Syncing the marketplace on its own installs nothing
+6. Click **Try in chat**. It opens a new chat with the skill already in the
+   message box; if the box shows a **Chat | Cowork** switch, choose **Cowork**.
+   Later, start a new chat, type `/idecide` and pick
+   **idecide-presentation-builder**
 
 **A walkthrough with screenshots of every screen:**
 [idecide.com/claude](https://idecide.com/claude)
@@ -45,6 +47,13 @@ is what we test against and what the walkthrough covers. These commands are here
 because you are reading this on GitHub.
 </details>
 
+**Installed a while ago and it looks out of date?** A marketplace added without
+**Sync automatically** stays on the version it first downloaded. On the Plugins
+page click **Add → Manage marketplaces**, open the **…** menu beside
+*myidecide-builder*, click **Check for updates** and switch on
+**Sync automatically**. If the plugin's page still shows an old version, remove
+the plugin and add it again.
+
 Updates arrive through the marketplace when we publish a new version. A plugin
 added with *Upload plugin* is a fixed copy and cannot update itself, which is
 why the steps above use a marketplace.
@@ -56,7 +65,8 @@ why the steps above use a marketplace.
   that presentation's address, which looks like
   `https://my.idecide.com/builder/create/<sessionId>`
 - **Cowork, in the Claude desktop app** for Mac or Windows, on a paid plan —
-  Pro, Max, Team or Enterprise. Cowork is not on the Free plan. Claude builds by
+  Pro, Max, Team or Enterprise. A free account can add the plugin but cannot
+  build with it: Cowork is not on the Free plan. Claude builds by
   driving the myiDecide Builder in a browser, through the Builder's own agent
   API in the page.
 - **No Anthropic API key.** It runs on your own Claude subscription.
