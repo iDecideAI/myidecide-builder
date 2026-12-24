@@ -67,8 +67,8 @@ two-element slide is for a section intro or a closing line, at most four per
 deck. Menus and questions carry a real headline above their buttons — no
 eyebrow (2026-10-21); a CTA its headline, support line, buttons, sender block and footage
 or a panel. Buttons are 68–84px tall on hairline-stroked glass plates with a
-40px icon; framed panels get 24px corners; the real logo sits in a
-corner of every slide after the reveal and large, centred, on the reveal —
+40px icon; framed panels get 24px corners; the real logo sits only on the
+slides the plan gives it (cover, menus, closing slides, and where the design calls for it) and large, centred, on the reveal —
 never smaller than 75px on its short side (Bren 2026-10-21: a 40px mark does
 not read on a phone; only a long side that would overflow its room lets the
 short side give), and in the drawing that suits what sits under it: the dark
@@ -186,4 +186,4 @@ an upload-library r2 url (search a dark still with `searchStockImages`, import i
 with `importStockImageBatch([{provider, id}])` and read its `meta.uri` — never a
 provider url). The Builder renders the rub natively after a reload — the hand
 and "Rub Your Screen" over the dark cover. The exact anatomy is in
-`references/platform-facts.md` ("Rub Your Screen").
+the browser route's platform facts (not part of this package) ("Rub Your Screen").

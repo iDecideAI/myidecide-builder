@@ -28,8 +28,8 @@ after slide read as one template again. So:
   before/after? Pick the unit that SHOWS that (rows, tiles, cards, bars, a
   figure and its caption, a quote, photo panels, a path of steps, a key) and
   design its cell for this content and this brand.
-- COMPOSE FROM PARTS. A designed slide is 14-38 blocks: the corner mark (or a
-  typographic wordmark when the deck has no logo), an eyebrow, a headline, a
+- COMPOSE FROM PARTS. A designed slide is 14-38 blocks: a logo only where the plan
+  places one (never a typed wordmark in its place), an eyebrow where it clarifies, a headline, a
   quieter line, the SUBSTANCE as a `repeat` of designed cells or a native
   graphic, and ONE detail that says designed. Six to twelve elements (a
   `repeat` counts as one). A two-element slide (headline over footage) is for

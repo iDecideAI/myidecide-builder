@@ -17,9 +17,8 @@ The same surface, one slide at a time. Read before you write:
   next, time a slide, read a site or a video's transcript, add and remove
   slides. Before you tell the person something cannot be done, or needs the
   slide rebuilt, or is theirs to do by hand in the Builder: look it up — in
-  this file, in `references/aiagent-surface.md` (every call the platform
-  exposes), in `references/platform-facts.md`, and in the live
-  `window.aiagent.instructions`. A refusal you have not checked this turn is a
+  this file, in `references/connector.md` (every change and its fields), and in the
+  connector's own tool descriptions, which are the live reference. A refusal you have not checked this turn is a
   guess, and one client was given the same wrong guess five times in a row,
   each citing the last. If you still conclude it is out of reach, say what you
   checked and offer the nearest thing that is possible; never refuse a whole
@@ -41,7 +40,7 @@ The same surface, one slide at a time. Read before you write:
   can carry two tracks (a rub prompt and a reveal): replace the one they mean.
   Slide 1 stays silent. This works on a slide you designed, one you have
   hand-edited and one you never built; nothing else on it moves.
-  `references/aiagent-surface.md` has the call.
+  `references/connector.md` has the change (`narration`).
 - **The presentation's length can be changed after it is built
   (2026-11-12).** "Make it shorter", "this is too long", "do the short
   version", "cut it to about 40 slides": read the live slide list, say where
@@ -184,7 +183,7 @@ The same surface, one slide at a time. Read before you write:
   - video → upload with `SH.uploadAsset(file)` and place the returned uri with
     `insertImportedVideo({id, label, meta:{uri, sourceSet:[{uri,width,height}]}}, x, y, w, h, 0, null)`
     — the placement call the platform sanctions; a raw r2 URL handed to a
-    plain fill freezes the renderer (`references/platform-facts.md` § 9).
+    plain fill freezes the renderer (the browser route's platform facts (not part of this package) § 9).
   Size the box from the file's own proportions: take one side from the layout
   and let the other follow, never both from the grid. To REPLACE something,
   delete that layer and place the upload in its box. An uploaded file stays in

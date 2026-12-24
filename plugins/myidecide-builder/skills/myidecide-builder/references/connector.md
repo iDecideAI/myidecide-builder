@@ -35,7 +35,7 @@ they do not say, from six full builds (2026-12-21 to -23) and a test pass on the
   {"do": "animate", "id": "tint", "enter": "none"},
   {"do": "animate", "id": "head", "enter": "slide", "direction": "right", "seconds": 1.2, "easing": "easeOutQuint"},
   {"do": "length", "afterNarration": 0.25},
-  {"do": "transition", "intro": {"style": "liquid-2", "color": "#03152B"}, "outro": {"style": "liquid-2", "color": "#FAF8F3"}}
+  {"do": "transition", "intro": {"style": "liquid-2", "color": "#03152B"}, "outro": {"style": "matte-transition-1", "color": "#FAF8F3"}}
  ]}
 ```
 
@@ -121,8 +121,13 @@ a circle or capsule; `outline` and `shadow` apply to it; `fit` sets fill, zoom, 
 
 **Buttons.** A button is a plate (shape) plus a label (text with `partOf`). The link lives on the plate; a linked
 button is ONE element in `sequence` and `cue` - name the plate, never plate and label. `size` goes to the LABEL's
-id. Add the button first, then lay an icon over it: the icon joins the button and takes the plate's start and
-entrance. An icon added before its button ends up under the plate. `outline` on a plate spreads to an icon
+id. Add the button first, then lay an icon over it, then send the plate's `animate` and `cue`: the icon takes
+the plate's entrance and start (RUN 2026-12-24: plate, icon and label all read `grow` 1.2 s, start 3.31 s, the
+cue on icon and label). An icon added in a LATER call over a button that is already timed does not follow it
+(same test: `fade` 0.6 s linear, no start, so it shows from 0 s while the plate arrives at 3.31 s): send that
+icon its own `animate` and `cue` in the call that adds it, and read both starts back. After replacing a
+button, check the slide for a leftover label from the old one (reported from a ChatGPT build: two label records
+per plate) and delete it. An icon added before its button ends up under the plate. `outline` on a plate spreads to an icon
 already on it - outline first, icon after. An icon's box is square on `add`; `box` afterwards.
 
 **Links.**
@@ -185,6 +190,31 @@ Builder - a last resort, never a way to check or finish your own work.
 - Per-corner radii on a shape or picture; ring arcs, pies, line charts (draw bars, dots and rings from shapes).
 - Grouping: move related elements by the same amount in one call.
 - Deleting a presentation.
+
+## A waiting slide with a button, as run (2026-12-24)
+
+Syntax only - the styles, colours and words come from the plan, and no two slides share a call.
+
+```json
+{"slideUuid": "<uuid>", "revision": 0, "settings": {"name": "Plans - Question", "autoAdvance": false},
+ "changes": [
+  {"do": "narration", "text": "Here is one thing to look at first. When you are ready, compare plans."},
+  {"do": "add", "kind": "button", "as": "topic", "text": "Compare plans", "fontSize": 40, "color": "#0878BE",
+   "textColor": "#FFFFFF", "radius": 40, "place": {"by": "spot", "x": 30, "y": 60}, "size": {"width": 40, "height": 11},
+   "link": {"type": "goToSlide", "slide": "<target uuid>", "choice": {"name": "Topic Viewed - Compare plans", "value": "Compare plans"}}},
+  {"do": "add", "kind": "icon", "as": "sym", "search": "price tag", "color": "#FFFFFF",
+   "place": {"by": "spot", "x": 31, "y": 60.5}, "size": {"width": 4.6, "height": 10}},
+  {"do": "animate", "id": "topic", "enter": "grow", "seconds": 1.2, "easing": "easeOutQuint"},
+  {"do": "cue", "ids": ["topic"], "say": "compare plans"},
+  {"do": "length", "seconds": 30},
+  {"do": "transition", "intro": {"fade": "#FFFFFF"}}
+ ]}
+```
+
+The answer carried `transitions: {intro: {ends: 1.2, fade: "#FFFFFF"}}`, `get_slide` showed the same, and the
+picture at `start` was plain white: an intro fade is native and can be checked. A ChatGPT build reported one
+fade that answered ok with no intro in the read-back; that was not reproduced. If it happens, send the
+transition change again by itself. Do not imitate a fade with a full-slide shape.
 
 ## Read on 2026-12-24 from the tool descriptions, not yet run
 

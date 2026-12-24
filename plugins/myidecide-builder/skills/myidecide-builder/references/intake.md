@@ -118,11 +118,12 @@ Ask for all three together, and make clear each is optional:
 - **A logo** (`.svg`, `.png`, `.jpg`) — *"And your logo? I'll place it on the
   cover and closing slides."* SVG is best.
 
-**On the logo, be straight about the mechanics.** A file you hold as bytes in
-the page — fetched from a URL the page can reach, or read from their attachment
-— goes into the deck through `uploadAndInsertImage` (the recipe is in 3d). If
-they attach nothing and the hunt in 3d finds nothing, say so and draw the name
-as a wordmark in the display face rather than promising a logo you do not have.
+**On the logo, be straight about the mechanics.** It goes into the presentation with the connector's
+`add_upload` (a PNG or JPG; an SVG is converted first - the skill's "The logo" has the routes). If they attach
+nothing and the research finds nothing usable, say so and ask for the file; never type the name as a wordmark in
+its place, and never promise a logo you do not have. By default it goes on the cover, the menus and the closing
+slides, and on the few other slides whose design calls for it - not on every slide. If they ask for it on every
+slide, or on none, do as they say.
 
 ### 3c. Building with test data
 

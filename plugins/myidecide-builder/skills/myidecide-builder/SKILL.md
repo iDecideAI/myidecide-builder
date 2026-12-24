@@ -33,16 +33,29 @@ done. Each is explained further down; this list is the contract.
 1. **Media on the slides.** At least two slides in three sit on footage or a photo (under a tint, beside a
    panel, or in a frame). A designed solid field is the exception: a quarter of the deck at most, never two
    running. Text over a flat colour is not a design.
-2. **The real logo**, uploaded and placed on the cover and in a corner of every slide. A typed wordmark is NOT a
-   substitute: if the logo cannot be uploaded, stop and say so ("The logo" below has the routes).
+2. **The real logo, placed where it belongs - not on every slide.** Uploaded once; on the cover, the menus and
+   the closing slides, and on the few other slides whose design calls for it ("The logo" below). A logo stamped
+   in a corner of every slide is a defect. A typed wordmark is NOT a substitute: if the logo cannot be uploaded,
+   stop and say so.
 3. **Things arrive as they are spoken.** On every narrated slide the headline lands first and each later unit
    arrives on the words that name it (`cue`). A slide whose elements all enter together in the first second is
    not animated - it is a still with a delay.
 4. **An entrance on every element** (1-1.5 s, easeOutQuint), chosen by where the element sits.
-5. **A transition on every slide**: an intro on each, an outro on each slide that moves on by itself.
+5. **Transitions, varied**: an intro on each slide and an outro on each slide that moves on by itself, drawn from
+   a small set of two to four styles given jobs in the plan. One style stamped on every slide is a defect.
 6. **Length set with `length`** on every slide: 0.25 s after the voice, or 30 s where it waits.
-7. **Buttons wired and tracked**, every path ending on a terminal slide, the menu slide set.
+7. **Buttons wired and tracked**, every path ending on a terminal slide, the menu slide set. **Every button
+   carries exactly one animated library icon** that arrives with its plate. The logo is never counted as an icon.
 8. **Every slide looked at** in its finished frame.
+9. **Every slide has substance.** Besides its headline, a slide carries one unit built from parts (rows, cards,
+   tiles, a stat, a quote, a bar graphic) and animated icons where they help. A headline over one small line is
+   a thin slide: four in a deck at most (section intros, closing lines).
+10. **No layout family runs the deck.** Layouts come from the recorded hand-built layouts first
+   (`references/layout-library.md`, section B); no family more than four times, never twice running along any
+   route a viewer can take.
+11. **Each slide is designed on its own.** Never build slides from one shared helper, loop or template with fixed
+   choices for the transition, the button or the layout. That is how a deck ends up with one transition, no
+   icons and one layout.
 
 Before the first preview link, fill in the **build card** ("The whole-presentation check") and show it to the
 person. If a number on it is short, go back and finish; do not hand over the preview with a note about it.
@@ -136,8 +149,11 @@ gate is passed, and the gate is shown, not assumed:
    `references/scene-craft.md`, `references/composition.md`, `references/layout-library.md`. Then
    `get_design_guide` from the connector (and `get_planning_guide` if you have not read it). A long file read in
    parts is read in ALL its parts; the first screen of a file is not the file.
-2. **Write a "Design standard" block into your working notes**: one line per file with the heading of its LAST
-   section (the proof you reached the end) and the two rules from it this presentation is most likely to break.
+2. **Write a "Design standard" block into your working notes**: for each file, THREE rules from it written as
+   decisions for this presentation, each naming the slides it governs and what you will check on the saved
+   slide ("layout-library: slides 8, 14, 22 take C3-V26, C5-V12, C2-V31 - check the boxes against the file").
+   A file's last heading proves nothing; a rule turned into a slide decision does. If your app cuts a long file
+   short, read it in consecutive ranges until its end, and never count a search extract as having read it.
 3. **If a file will not open** - the references did not come with the skill, or your app only loaded this page -
    STOP. Say that the skill's design references are missing from this install, name the files, and send the
    person to `https://idecide.com/myidecide-builder` to reinstall. Never design from memory of what such files
@@ -161,11 +177,17 @@ connector does that job (`references/connector.md`). Then write the plan into yo
    FIELDS it alternates (footage under a field tint 55-72% with a scrim under the copy; footage under the brand
    colour at 85%+; a framed clip on a solid; a designed solid field); type habits; two or three entrance kinds;
    the feature object.
-2. **Per slide:** Slide Name, kind, words of narration, on-screen copy, where it goes next; its layout FAMILY or
-   recorded layout (from the library), its headline AXIS (left, centre, right), its field, its footage hint, its
-   substance unit, its detail, its type roles.
-3. **A ledger,** updated as slides are built: families, axes, fields, devices, headline entrances, queries and
-   clip ids used.
+2. **Per slide, one line in the plan:** Slide Name | kind | goes next | recorded layout (its code, e.g. C3-V26) or
+   family | headline AXIS (left, centre, right) | field | footage hint | substance unit | animated icons (concept
+   per button, plus any display icons) | logo yes/no and why | intro style and colour | outro style and colour |
+   later cue words. Words of narration and on-screen copy sit with it.
+3. **Start from the hand builds.** For each slide look first in `references/layout-library.md` section B (the
+   layouts recorded from iDecide's own custom builds) for one whose job matches, and take its construction. Fall
+   back to a bare family (section A) only when none fits. At least half the deck stands on a recorded layout.
+4. **The transition set:** two to four styles from `list_transitions`, each with a job (for example one for
+   chapter boundaries, one for ordinary steps, one for answers), written at the top of the plan.
+5. **A ledger,** updated as slides are built: layouts and families, axes, fields, devices, headline entrances,
+   transition styles, icon ids, logo placements, queries and clip ids used.
 
 The plan passes only if all of this holds; fix the plan, not the slides:
 
@@ -260,13 +282,13 @@ Design the slide from the plan, then send it whole (`references/connector.md` ha
    applies the 10% speed-up and the silence trim itself).
 3. Back to front: `background`; the slide's footage or photo from the plan with `behind: true` (a slide with no
    media is the planned exception, not the default); tint and scrim (a shape takes `opacity` and `radius`
-   on the `add`; a fading scrim is `gradient` with `opacities`); the logo; text (each with `size.width`); shapes;
+   on the `add`; a fading scrim is `gradient` with `opacities`); the logo only where the plan says yes; text (each with `size.width`); shapes;
    buttons with their `link` and `choice`; then an icon laid over each button.
 4. Name every added element with `as`. Then, by those names: `corners`, `textStyle`, `textAlign`, `shadow`,
    `outline`; an entrance on EVERY element (`animate`, or `sequence` for a set); and a `cue {ids, say}` for every
    unit after the headline, with `say` set to two or three words of the narration where that unit is named. A
    slide with a voice of 6 s or more has at least two arrival moments after the headline. Only the stage (media,
-   tint, scrim, logo) and the headline are there from the start.
+   tint, scrim, a planned logo) and the headline are there from the start.
 5. `length`: `{"afterNarration": 0.25}` on a slide that moves on, `{"seconds": 30}` on one that waits (menu,
    question, CTA, terminal, cover). Never time elements' ends by hand.
 6. `transition`, the last change.
@@ -292,19 +314,30 @@ a background or hero media 2-4 s, or `enter: "none"` when the same clip carries 
 tints and scrims `enter: "none"`; always `easing: "easeOutQuint"` (`pop` takes none). By the nearer edge: a
 left-half element slides in from the left, a right-half one from the right; headlines rise (slide, direction up)
 or fade; buttons and discs `grow`; bars and rules `wipe`. Units arrive 0.18 s apart in stack order with
-`sequence`; the parts of one unit share an entrance. At least three kinds on a slide; no one headline entrance on
-more than a quarter of the deck or three slides running. `cue {ids, say}` brings a unit in on the words that
-name it on a slide of 10 s or more; everything has landed within 45% of the slide, and buttons are there by the
-time the voice asks the viewer to choose. A linked button is ONE element: name its plate, never plate and label.
-A persistent element (the corner logo) has `enter: "none"` on every slide.
+`sequence`; the parts of one unit share an entrance. At least three kinds on a slide. The deck's language names
+three or four headline entrances; none on more than a third of the deck or three slides running. The stage and the
+headline are there from the start; every later unit arrives on the words that name it (`cue {ids, say}`), and
+buttons are there by the time the voice asks the viewer to choose. Where the words and a percentage disagree,
+the words win. A linked button is ONE element: name its plate, never plate and label. A logo carried over from
+the slide before has `enter: "none"`; a logo that is new on its slide gets an entrance like anything else.
 
-**Transitions** are part of every slide's own call, at `speed` 1 unless the person asks for faster: a waiting slide gets an intro and no outro; an auto-advancing slide both; an outro wears the
-colour of the next slide's intro (from the plan's field for that slide); colours are the theme colour, white or
-black. About HALF of the slides an outro leads into open with `intro: {fade: <that outro's colour>}` instead of a
-wipe; a slide nothing flows into always wipes in. After a voice of 5 s or less the outro starts as the voice
-ends: give that slide `length {afterNarration: <the outro style's seconds>}`. A run of slides sharing one
-background takes no transitions inside the run. A transition is a pair: no outro into a slide with no intro.
-None on or into a Logo Reveal, none on a slide with an embed.
+**Leave time to read the last thing.** An outro covers the end of the slide. After the save, read
+`transitions.outro.starts` and compare it with the last unit's start plus its entrance: it should be on screen at
+least a second before the outro. If it is not, cue it on an earlier phrase of the same sentence. Only when a
+late figure or price must be read after it is spoken, lengthen that one slide (`afterNarration`) and note it.
+
+**Transitions** are part of every slide's own call, at `speed` 1 unless the person asks for faster, in the styles
+the plan gave their jobs - never one style on every slide. A waiting slide gets an intro and no outro; an
+auto-advancing slide both; an outro wears the colour of the next slide's intro (from the plan's field for that
+slide), so every slide flowing into one slide leaves in that slide's colour; colours are the theme colour, white
+or black. About HALF of the slides an outro leads into open with `intro: {fade: <that outro's colour>}` instead
+of a wipe (count each destination once); a slide nothing flows into always wipes in. The fade is native: the
+answer and `get_slide` show `transitions.intro.fade`, and the slide's start frame is that colour. If it is
+missing from the answer, send that one change again; never fake a fade with a shape laid over the slide. After a
+voice of 5 s or less the outro starts as the voice ends: give that slide
+`length {afterNarration: <the outro style's seconds>}`. A run of slides sharing one background takes no
+transitions inside the run. A transition is a pair: no outro into a slide with no intro. None on or into a Logo
+Reveal, none on a slide with an embed.
 
 ### Buttons, links, tracking
 
@@ -313,9 +346,13 @@ None on or into a Logo Reveal, none on a slide with an embed.
 takes its widest member's width; six or more menu rows go two abreast; option cards 490 px wide or more. A label
 never wraps and never breaks a word: widen the plate or shorten the label. No answer key - every answer the same
 colour; only Move Ahead / Finish Up / Continue wears the contrast colour, never on a question. **One animated icon
-per button, laid over the plate:** add the button, outline it if it has an outline, THEN add the icon over it -
-it joins the button and takes its start and entrance. Concept, else an arrow, a check on finish, a left arrow on
-Back.
+per button, laid over the plate - on EVERY button, from the first draft:** search three candidate concepts per
+button (`search_icons`, `tones: 2`), choose by meaning, one drawing style per set. In the slide's call: add the
+button, outline it if it has an outline, THEN add the icon over it, THEN the plate's `animate` and `cue` - the
+icon then takes the plate's entrance and start. An icon added LATER to a button that is already timed does not
+(it shows from 0 s with the default fade): give it the plate's `animate` and `cue` itself in that call, and read
+both starts back. Concept, else an arrow, a check on finish, a left arrow on Back. Content slides use animated
+icons too, wherever a row, card or stat has a concept to show.
 
 **Tracking, on by default** (`choice {name, value}` in the link): question answers `"<Question> - <Answer>"`;
 menu topics `"Topic Viewed - <topic>"` (not Finish Up, Move Ahead or Back); final choices
@@ -335,9 +372,19 @@ figures. A slider, form, Logo Reveal or embed has a slide of its own.
 
 ### The fixed pieces
 
-**The logo:** top-centre on the cover, then one corner of every slide (not the top-right), short side 75 px or
-more (10.4% of the height), the light drawing on dark fields and footage, the dark one on light. It is added in
-each slide's own call. `add_upload` takes JPG and PNG pictures and Lottie JSON - **it refuses an SVG file.** So,
+**The logo - where it belongs, not everywhere.** A logo in the corner of every slide makes every slide look the
+same and takes room the design needs. Unless the person asks otherwise:
+- **Always:** the cover (top-centre or with the title), both main menus, each terminal / closing slide.
+- **Where the design calls for it:** a chapter opener, a slide that is about the company itself, a product or
+  proof slide where the mark is part of the picture, a recorded layout that has a logo in it.
+- **Nowhere else.** Ordinary content slides carry no logo. As a guide, one slide in four or five carries it.
+- With a Logo Reveal, nothing before the reveal carries it and the reveal is its first appearance.
+- "On every slide", "only on the cover" or "none" from the person is followed as said. Ask in the intake only if
+  they raise it.
+Where it is placed: short side 75 px or more (10.4% of the height), never the top-right corner (the player's
+menu), the light drawing on dark fields and footage, the dark one on light, the same position on the slides that
+share a layout. Never leave an empty plate or band where a logo used to be. It is added in
+that slide's own call. `add_upload` takes JPG and PNG pictures and Lottie JSON - **it refuses an SVG file.** So,
 in this order, until one works:
 1. A PNG (transparent) or JPG of the logo from the site: the header image, the `og:image`, a press or brand
    page, the favicon's large version. Upload its address.
@@ -349,7 +396,7 @@ Both tones are needed when the deck has dark and light fields. Never type the br
 the logo; if the build has to go on without one, the report's first line says the logo is missing.
 
 **The cover.** `get_slide` the Play Button slide and restyle it completely: nothing of the stock cover's colour,
-icon or type remains. It always waits for the viewer's click, whatever its auto-advance says. Brand field, the logo, the title, the static "Click anywhere to Begin" pill (`noAction`),
+icon or type remains. It always waits for the viewer's click, whatever its auto-advance says. Brand field, the logo (unless a Logo Reveal comes later), the title, the static "Click anywhere to Begin" pill (`noAction`),
 the sender's name and email. No narration, no form field, no auto-advance.
 
 **The Hamburger Menu** is the last slide: `set_slide_settings menu: true`; `set_menu_button_color` in a brand
@@ -396,13 +443,23 @@ be caught early in its own animation. Those are the picture, not faults.
    | Slides | n |
    | On footage or a photo | n of n (two in three at least) |
    | Clips used more than once (menu twins apart) | 0 |
-   | With the logo | n of n |
-   | With an intro transition | n of n |
+   | Logo placements: planned / placed | n / n (cover, menus, closing slides; not every slide) |
+   | Recorded layouts used / most-used family | n / name x n (four at most) |
+   | Same family twice running on any route | 0 |
+   | Thin slides (a headline and one line) | n (four at most) |
+   | Buttons with one animated library icon | n of n |
+   | Display icons on content slides (logo not counted) | n |
+   | Transition styles used | names (two to four) |
+   | With an intro: wipes / native fades | n / n |
    | Auto-advancing slides with an outro | n of n |
+   | Last unit on screen a second before the outro | n of n |
    | Narrated slides with at least one cued unit | n of n |
    | Slides with any element left on the default entrance | 0 |
    | Waiting slides at 30 s / others at voice + 0.25 | n / n |
-   | Buttons with a target and a tracking name | n of n |
+   | Buttons with a target / tracked choices / plain navigation | n / n / n |
+
+   Fill every row from the SAVED slides (`list_slides`, `get_slide`), never from the plan or from memory. A row
+   you could not read is "not checked", not a pass.
 
 8. `get_preview_link`. `publish` only when asked.
 9. Close the timing log with the total.
@@ -477,7 +534,7 @@ a breakdown of what went wrong). Do not offer it, mention it or attach it otherw
 **When asked, write the report** under these headings, short and factual. It covers the WHOLE session from the
 first message - the first build and every later pass - not only the last thing you did:
 
-1. **Run** - skill version (0.9.0); the app and the model you are, as far as you know; the date; build or
+1. **Run** - the plugin's version if you can see it (its manifest), else "unknown"; the app and the model you are, as far as you know; the date; build or
    edit; the presentation's title and id; slide count. Whether you could write files, read a clock, search the
    web, show a question card, and pass an attached file to the connector.
 2. **Time** - total, then one line per stage with its time and number of connector calls (from the timing log).

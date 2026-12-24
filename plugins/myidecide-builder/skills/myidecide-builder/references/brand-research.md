@@ -31,12 +31,7 @@ every figure, quote, date or claim the script states that came from the site
 or a search, each with where it was read. A figure in the script that is in
 neither the answers, the uploads nor `scriptEvidence` is a defect.
 
-**Where the wordmark comes from when there is no logo (2.2.2).** The
-Extension's renderers set the brand name as a typeset wordmark — the display
-face, 30 px, spaced caps (0.16 tracking), ink or white for the field — in the
-free corner of every content slide when the hunt below finds nothing. Do the
-same: the hand-built demo decks (302/311) carry exactly that line on every
-slide, and it is much of why they read as branded.
+**When there is no logo.** On the connector route a typed wordmark is never a substitute: ask the person for the file (the skill's "The logo"). The paragraph this replaced described the Extension's typeset wordmark.
 
 **The palette — who decides.** If the person gave colours or fonts in
 `visual`, those win, full stop. If they gave none, look the brand up on
@@ -72,7 +67,7 @@ page** (a `fetch` in the page, then a `File`) — upload.wikimedia.org,
 cdn.worldvectorlogo.com and cdn.brandfetch.io answer the page with CORS;
 the brand's own site usually does not, and neither do logo.clearbit.com or
 Google's favicon service. Small clients will often miss; check anyway, because
-a hit replaces a typed wordmark with the real mark on every slide.
+a hit gives the real mark for the slides that carry it.
 
 **The upload / reuse recipe (verified).** Recolour the SVG *text* before
 upload — the mark's fill to `#ffffff` for dark fields and to the brand ink for
@@ -93,7 +88,7 @@ await api.currentSlide.images.insertUploadedImage(rec, x, y, w, h, 0, null);
 A response-shaped object carrying the r2 uri places everywhere (26 placements
 on the brand test deck, all Ready after a reload); a bare URL string returns 0.
 Contain fill mode; size from the SVG's aspect; pick the light or dark drawing
-by the slide's field. `references/platform-facts.md` has the full entry.
+by the slide's field. the browser route's platform facts (not part of this package) has the full entry.
 
 **Where the logo goes** is the design's call — small at a consistent corner
 on content slides, top-centre on the cover, large and centred on the Logo

@@ -48,7 +48,7 @@ built and play broken.
   `engine.block.generateThumbnailAtTimeOffset(296, t)` (a PNG `Blob` of the
   current page; browser only). Both take the time as an argument, so no
   `setPlaybackTime` first; both cap at 512 px high. Details:
-  `references/platform-facts.md` § 2026-09-28.
+  the browser route's platform facts (not part of this package) § 2026-09-28.
 - **Delivery is full-screen landscape on a phone.** The 1558×720 canvas is
   ~7 inches wide in the viewer's hand. **28px is the absolute minimum font
   size**, hero type is 44px+, and touch targets are finger-sized (≥490px wide
