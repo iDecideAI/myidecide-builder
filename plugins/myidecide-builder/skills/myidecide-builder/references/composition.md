@@ -1,3 +1,11 @@
+
+# Composition - the design system
+
+> **Carried over from the released skill.** Everything about WHAT to build holds. Where this text names
+> `window.aiagent`, `api.*`, the engine, blocks, the tab, the save model, a reload or REST, that was the browser
+> route's mechanics: the same job is done with the connector, as `connector.md` describes. Sizes in px are on the
+> 1558x720 canvas; the connector takes boxes in % (x% = px / 15.58, y% = px / 7.2) and font sizes in the same px.
+
 > **Reference for the myiDecide Presentation Builder skill.** Two documents:
 > the ELEMENT CONTRACT (the binding rules every drawn slide obeys — grouping,
 > the cover, axis, buttons, graphics in the flow, shortcodes, measuring)
@@ -786,15 +794,6 @@ Always **one grouped unit** of stacked layers: plate (fill + corner radius = the
 - No duplicate or soft footage; every graphic from real figures (a graphic may share a slide with a stat trio or a legend).
 - The accent used where it means something; a status colour is a hex; ≤ 2 field colours deck-wide plus the brand-colour tint.
 - Composition differs from the previous slide; family not already used 4×; no signature device past its two uses, no headline entrance on a quarter of the deck.
-
-### 10. Building in myiDecide (img.ly CE.SDK v1.74.1) — what the builder does with a scene
-- Page **1558 × 720**, one page per slide. The stage's solid field is the page colour itself; footage is placed through the platform's api (device-adaptive renditions), never as a raw fill.
-- Every text is **one block per string**, auto-height, named by role (`headline`, `eyebrow`, `body`, `numeral`…); buttons are `btn:<target>` / `btnurl:<url>` / `btnfinish:<TITLE>|<url>` plates with `btn/icon` + `btn/label`; lists are `row/*`, `card/*`, `chip/*`, `step/*`; graphics `bar/*`, `dot/*`, `stat/*`, `chart`.
-- Group marks (`idecide/group`, `idecide/groupRole`) ride in the slide's bytes so wiring, animation, edits and audits all see the same units.
-- **Animation:** heroes rise on their baseline; buttons grow; panels and rows slide from the nearer edge (the edge rule); bars grow upward; everything else fades; slots 0.18s apart bottom-to-top, parts 0.08s apart; stage media fades in slowly; EaseOutQuint everywhere; every layer runs to the slide's end (narration + 0.25s tail).
-- The page is stamped `idecide/layout: fixed`: later passes only tighten text boxes, keep buttons apart and keep everything on canvas — a designed composition is never re-packed.
-- **Keep effects simple:** solid or single 2-stop gradient fills, at most one soft shadow per element, plain rect / rounded rect / ellipse. No blur, blend modes, masks or layered shadows.
-- Personalization tokens are literal bracketed strings in their own text blocks; the sender block is one element.
 
 ### 11. Failure modes this document prevents
 | Symptom | Root cause | Correct move |

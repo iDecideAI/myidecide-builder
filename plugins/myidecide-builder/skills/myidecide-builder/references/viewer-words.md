@@ -1,3 +1,10 @@
+# Viewer words
+
+> **Carried over from the released skill.** Everything about WHAT to build holds. Where this text names
+> `window.aiagent`, `api.*`, the engine, blocks, the tab, the save model, a reload or REST, that was the browser
+> route's mechanics: the same job is done with the connector, as `connector.md` describes. Sizes in px are on the
+> 1558x720 canvas; the connector takes boxes in % (x% = px / 15.58, y% = px / 7.2) and font sizes in the same px.
+
 > **Reference for the myiDecide Presentation Builder skill.** The words the
 > build writes on a slide ITSELF, in every language the myiDecide AI ships —
 > generated from its language bundles, never edited by hand. When a

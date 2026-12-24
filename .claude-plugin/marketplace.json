@@ -10,12 +10,12 @@
       "name": "myidecide-builder",
       "displayName": "myiDecide Builder",
       "source": "./plugins/myidecide-builder",
-      "description": "Build and edit interactive myiDecide presentations directly in the myiDecide Builder.",
+      "description": "Build and edit interactive myiDecide presentations through the myiDecide connector: script, bespoke slide design, stock video and animated icons, narration, menus, buttons and tracked choices.",
       "author": {
         "name": "iDecide Interactive",
         "url": "https://idecide.com"
       },
-      "homepage": "https://idecide.com/claude",
+      "homepage": "https://idecide.com/myidecide-builder",
       "license": "LicenseRef-Proprietary",
       "category": "productivity",
       "keywords": [

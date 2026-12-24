@@ -1,3 +1,10 @@
+# Script craft
+
+> **Carried over from the released skill.** Everything about WHAT to build holds. Where this text names
+> `window.aiagent`, `api.*`, the engine, blocks, the tab, the save model, a reload or REST, that was the browser
+> route's mechanics: the same job is done with the connector, as `connector.md` describes. Sizes in px are on the
+> 1558x720 canvas; the connector takes boxes in % (x% = px / 15.58, y% = px / 7.2) and font sizes in the same px.
+
 > **Reference for the myiDecide Presentation Builder skill.** How to write the
 > narration and on-screen copy. Written as guidance to the writer; apply it to
 > your own drafting.
@@ -327,8 +334,8 @@ Reuse ONE gate sentence per deck rather than writing bespoke ones. Canonical var
   or schedule a call to have your questions answered!" [08]. A second-chance ladder may follow a decline:
   decline → "Not a problem! Are you ready to order…?" → still-no → options menu ending `No Thank You` [17].
 - **URLs & rep info** live in OS, never spoken. Note the replicated-link mechanics for the builder:
-  - `(https://example.com/acmehealth/products) acmehealth is the username` [01]
-  - `("jordan" is the rep identifier)` [03]; `D1 IS THE REP'S "SPONSOR ID"` [08]
+  - `(https://thehappyco.com/elevatelife/products) elevatelife is the username` [01]
+  - `("mickey" is the rep identifier)` [03]; `D1 IS THE REP'S "SPONSOR ID"` [08]
   - `GOES TO REP'S CALENDLY` [20][27]; `Book a Zoom (goes to rep's calendly)` [16]
   - `SHOW REALTOR'S CONTACT NAME, EMAIL, PHONE, SOCIAL MEDIA HANDLES AND PICTURE` [12]
 

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "myidecide": {
+      "type": "http",
+      "url": "https://mcp.myidecide.com/mcp"
+    }
+  }
+}

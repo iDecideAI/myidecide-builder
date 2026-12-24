@@ -1,0 +1,42 @@
+{
+  "name": "myidecide-builder",
+  "version": "2.3.22",
+  "description": "Build and edit interactive myiDecide presentations through the myiDecide connector: script, bespoke slide design, stock video and animated icons, narration, menus, buttons and tracked choices.",
+  "author": {
+    "name": "iDecide Interactive",
+    "url": "https://idecide.com"
+  },
+  "homepage": "https://idecide.com/myidecide-builder",
+  "repository": "https://github.com/iDecideAI/myidecide-builder",
+  "license": "LicenseRef-Proprietary",
+  "keywords": [
+    "presentation",
+    "interactive-video",
+    "myidecide",
+    "idecide",
+    "branching"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "myiDecide Builder",
+    "shortDescription": "Build and edit interactive myiDecide presentations",
+    "longDescription": "Builds and edits interactive myiDecide presentations through the myiDecide connector: the intake, brand research, the script, a design for every slide, stock video and animated icons, narration, menus, buttons and tracked choices, with a check of its own work.",
+    "developerName": "iDecide Interactive",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://idecide.com/myidecide-builder",
+    "privacyPolicyURL": "https://idecide.com/policies/#sec12",
+    "termsOfServiceURL": "https://idecide.com/policies/#sec1",
+    "defaultPrompt": [
+      "Build a new myiDecide presentation for my company",
+      "Edit one of my myiDecide presentations"
+    ],
+    "brandColor": "#3B54A3",
+    "composerIcon": "./icon.png",
+    "logo": "./icon.png"
+  }
+}
