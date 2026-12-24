@@ -4,7 +4,7 @@
   "displayName": "myiDecide Builder",
   "icon": "./icon.png",
   "description": "Build and edit interactive myiDecide presentations through the myiDecide connector: script, bespoke slide design, stock video and animated icons, narration, menus, buttons and tracked choices.",
-  "version": "2.3.23",
+  "version": "2.3.24",
   "author": {
     "name": "iDecide Interactive",
     "url": "https://idecide.com"

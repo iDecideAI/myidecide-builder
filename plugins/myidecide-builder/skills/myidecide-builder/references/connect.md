@@ -38,13 +38,12 @@ The plugin carries the connector here too, and it updates by itself.
 1. Open **Plugins** in the left sidebar.
 2. Click **Add** (top right), then **Add a marketplace**.
 3. In **Source** type `iDecideAI/myidecide-builder` and click **Add marketplace**. Leave the other boxes empty.
-4. Under **iDecide**, open **myiDecide Builder** and click **Connect**. That adds the plugin; it does NOT sign
-   you in to the connector (seen 2026-12-24: after Connect the server read "Tools unavailable").
-5. On the plugin's page, click the gear beside **Myidecide** under MCP servers. In the list that opens, find
-   **myidecide** under "From plugins", click **Authenticate**, sign in with your myiDecide login and allow access.
-6. Start a new chat, type `@` and choose **myiDecide Builder**.
+4. Under **iDecide**, open **myiDecide Builder** and click **Connect**. A sign-in window opens by itself: sign in
+   with your myiDecide login and allow access.
+5. Start a new chat, type `@` and choose **myiDecide Builder**.
 
-If the plugin is installed and the tools are still missing, step 5 is almost always what was skipped.
+If no sign-in window opened (it did not, briefly, on 2026-12-24): on the plugin's page click the gear beside
+**Myidecide** under MCP servers, then **Authenticate** beside **myidecide**, and sign in.
 
 ## ChatGPT on the web (chatgpt.com)
 
@@ -55,7 +54,7 @@ On the web the connector is added by hand, once. The skill is a separate downloa
 3. **Name:** `myiDecide`. **Connection:** leave it on **Server URL** and paste `https://mcp.myidecide.com/mcp`.
    **Authentication:** leave it on **OAuth**.
 4. Tick **I understand and want to continue**, then click **Create as a plugin**.
-5. Sign in with your myiDecide login when the window opens, and allow access.
+5. Click **Continue to myiDecide**, sign in with your myiDecide login and allow access.
 6. Start a new chat, type `@` and choose **myiDecide Builder**.
 
 If the skill itself is missing on the web (the person is reading these steps somewhere else): download the

@@ -45,8 +45,7 @@ Then `/mcp` to sign in to myiDecide.
 2. Click **Add** at the top right, then **Add a marketplace**
 3. In **Source** type `iDecideAI/myidecide-builder` and click **Add marketplace**
 4. Under **iDecide**, open **myiDecide Builder** and click **Connect**
-5. On the plugin's page, click the gear beside **Myidecide** under MCP servers, then click **Authenticate**
-   beside **myidecide** and sign in with your myiDecide login. ChatGPT does not ask for this by itself
+5. Sign in to **myiDecide** in the window that opens, and allow access
 6. Start a new chat, type `@` and choose **myiDecide Builder**
 
 The connector comes with the plugin. Updates arrive by themselves.
