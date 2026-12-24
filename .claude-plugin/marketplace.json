@@ -10,7 +10,7 @@
       "name": "myidecide-builder",
       "displayName": "myiDecide Builder",
       "source": "./plugins/myidecide-builder",
-      "description": "Build and edit interactive myiDecide presentations through the myiDecide connector: script, bespoke slide design, stock video and animated icons, narration, menus, buttons and tracked choices.",
+      "description": "Build and edit interactive myiDecide presentations through the myiDecide connector: script, bespoke slide design, stock video and animated icons, narration, menus, buttons and tracked choices. Works only through iDecide's own myiDecide connector (mcp.myidecide.com), signed in to with your myiDecide account. Voice-overs are produced by a text-to-speech AI model, and AI Builder (used only when you ask for it by name) by a second AI model; iDecide Interactive runs both on its myiDecide platform.",
       "author": {
         "name": "iDecide Interactive",
         "url": "https://idecide.com"

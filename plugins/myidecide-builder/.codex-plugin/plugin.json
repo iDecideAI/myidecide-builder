@@ -1,7 +1,7 @@
 {
   "name": "myidecide-builder",
-  "version": "2.3.25",
-  "description": "Build and edit interactive myiDecide presentations through the myiDecide connector: script, bespoke slide design, stock video and animated icons, narration, menus, buttons and tracked choices.",
+  "version": "2.3.26",
+  "description": "Build and edit interactive myiDecide presentations through the myiDecide connector: script, bespoke slide design, stock video and animated icons, narration, menus, buttons and tracked choices. Works only through iDecide's own myiDecide connector (mcp.myidecide.com), signed in to with your myiDecide account. Voice-overs are produced by a text-to-speech AI model, and AI Builder (used only when you ask for it by name) by a second AI model; iDecide Interactive runs both on its myiDecide platform.",
   "author": {
     "name": "iDecide Interactive",
     "url": "https://idecide.com"
@@ -21,7 +21,7 @@
   "interface": {
     "displayName": "myiDecide Builder",
     "shortDescription": "Build and edit interactive myiDecide presentations",
-    "longDescription": "Builds and edits interactive myiDecide presentations through the myiDecide connector: the intake, brand research, the script, a design for every slide, stock video and animated icons, narration, menus, buttons and tracked choices, with a check of its own work.",
+    "longDescription": "Builds and edits interactive myiDecide presentations through the myiDecide connector: the intake, brand research, the script, a design for every slide, stock video and animated icons, narration, menus, buttons and tracked choices, with a check of its own work. Works only through iDecide's own myiDecide connector (mcp.myidecide.com), signed in to with your myiDecide account. Voice-overs are produced by a text-to-speech AI model, and AI Builder (used only when you ask for it by name) by a second AI model; iDecide Interactive runs both on its myiDecide platform.",
     "developerName": "iDecide Interactive",
     "category": "Productivity",
     "capabilities": [

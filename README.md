@@ -71,6 +71,20 @@ presentation". The builder asks whether this is new or an existing presentation,
 (or takes your own script, brochure or deck), shows you the script and the look before it builds, then builds
 and checks its own work. Nothing is published until you ask.
 
+## Where your data goes, and which AI writes what
+
+- The plugin sends data only to iDecide's own myiDecide connector, `mcp.myidecide.com`, run by iDecide
+  Interactive. You sign in with your own myiDecide account (OAuth); the plugin ships
+  no key and reads no credential from your computer.
+- What is sent is what a presentation needs: slide text, narration lines, layout and settings, the address of a
+  logo or picture you want placed, and files you choose to add. It goes into your own myiDecide account.
+- Your AI app (Claude or ChatGPT) writes the script and designs the slides itself. Two results come from other AI
+  models, both run by iDecide Interactive on its myiDecide platform: **voice-overs** (a text-to-speech AI model
+  reads each slide's narration text) and **AI Builder**, myiDecide's own AI, which is used only when you ask for
+  it by name.
+- Since version 2.3.22 the plugin works through this connector; earlier versions drove the myiDecide Builder at
+  `my.idecide.com` in your browser, with the same myiDecide account.
+
 ## What is in this repository
 
 ```

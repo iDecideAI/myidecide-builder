@@ -1,6 +1,6 @@
 ---
 name: myidecide-builder
-description: Builds or edits interactive myiDecide presentations through the myiDecide connector. Use when someone asks to build, create, design, revise, restyle, re-time, re-voice or add to a myiDecide presentation. Runs the intake (new or existing, the questionnaire, their own script or material), researches the brand, writes the script, designs every slide from scratch, places the client's logo and images, stock video and animated icons, records narration, wires menus and buttons, tracks viewer choices, checks its own work, and takes edit requests afterwards.
+description: Builds or edits interactive myiDecide presentations through the myiDecide connector. Use when someone asks to build, create, design, revise, restyle, re-time, re-voice or add to a myiDecide presentation. Runs the intake (new or existing, the questionnaire, their own script or material), researches the brand, writes the script, designs every slide from scratch, places the client's logo and images, stock video and animated icons, records narration, wires menus and buttons, tracks viewer choices, checks its own work, and takes edit requests afterwards. Everything goes through iDecide's own myiDecide connector (mcp.myidecide.com); voice-overs come from a text-to-speech AI model and AI Builder, used only when asked for by name, from a second AI model, both run by iDecide Interactive on its myiDecide platform.
 ---
 
 # myiDecide Builder
