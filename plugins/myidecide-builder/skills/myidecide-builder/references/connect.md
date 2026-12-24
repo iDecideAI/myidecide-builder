@@ -38,11 +38,13 @@ The plugin carries the connector here too, and it updates by itself.
 1. Open **Plugins** in the left sidebar.
 2. Click **Add** (top right), then **Add a marketplace**.
 3. In **Source** type `iDecideAI/myidecide-builder` and click **Add marketplace**. Leave the other boxes empty.
-4. Under **iDecide**, open **myiDecide Builder** and click **Connect**. Sign in to myiDecide when asked.
-5. Start a new chat, type `@` and choose **myiDecide Builder**.
+4. Under **iDecide**, open **myiDecide Builder** and click **Connect**. That adds the plugin; it does NOT sign
+   you in to the connector (seen 2026-12-24: after Connect the server read "Tools unavailable").
+5. On the plugin's page, click the gear beside **Myidecide** under MCP servers. In the list that opens, find
+   **myidecide** under "From plugins", click **Authenticate**, sign in with your myiDecide login and allow access.
+6. Start a new chat, type `@` and choose **myiDecide Builder**.
 
-If the plugin is already installed and only the connector is missing: open the plugin on the Plugins page and
-connect or sign in to **myiDecide** there, then start a new chat.
+If the plugin is installed and the tools are still missing, step 5 is almost always what was skipped.
 
 ## ChatGPT on the web (chatgpt.com)
 
